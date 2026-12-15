@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shop</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+<h1>Shop:</h1>
+
+<p id="points"></p>
+
+    <a href="index.html">
+        <button id="backButton">🔙</button>
+    </a><br>
+
+    <h2>background color</h2>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('black')">black</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('white')">white</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('red')">red</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('orange')">orange</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('yellow')">yellow</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('green')">green</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('blue')">blue</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('purple')">purple</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestBackgroundChange('pink')">pink</button>
+    
+   <div id="ConfirmPurchase" popover>
+    <p>confirm purchase?</p>
+    <button popovertarget="ConfirmPurchase" popovertargetaction="hide" onclick="cancelBackgroundChange()">NON</button><button popovertarget="ConfirmPurchase" popovertargetaction="hide" onclick="confirmBackgroundChange()">el si</button>
+</div> 
+
+
+    <h2>text color</h2>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('black')">black</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('white')">white</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('red')">red</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('orange')">orange</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('yellow')">yellow</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('green')">green</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('blue')">blue</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('purple')">purple</button>
+    <button popovertarget="ConfirmPurchase" onclick="requestTextColorChange('pink')">pink</button>
+
+    <script src="index.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>

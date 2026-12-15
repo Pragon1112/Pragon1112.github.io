@@ -90,8 +90,10 @@ function init() {
     const pointValue = localStorage.getItem(POINTS_KEY);
     points = pointValue !== null ? Number(pointValue) : 0;
 
-    loadTasks();
-    renderAllTasks();
+    if (taskList) {
+        loadTasks();
+        renderAllTasks();
+    }
     updatePointsDisplay();
 }
 

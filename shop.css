@@ -1,0 +1,66 @@
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+h1{
+    font-size: 8rem;
+    margin: 10px;
+}
+button{
+    margin:1%;
+    background-color: transparent;
+    color: aliceblue;
+    font-size: 2em;
+    border: 5px solid;
+    border-radius: 10px;
+}
+button:hover{
+    background-color:hsla(0, 0%, 17%, 0.138);
+    color: aliceblue;
+}
+button:active{
+    font-size: 2.5rem;
+}
+#backButton{
+        position:fixed;
+    top: 90%;
+    left: 90%;
+}
+/* 1. Style the popup box itself */
+[popover], dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 400px;
+  width: 90%;
+  background-color: #3a3a3a79;
+  color: aliceblue;
+  font-family: system-ui, -apple-system, sans-serif;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 
+              0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+/* 2. Style the dimmed background behind the popup */
+[popover]::backdrop, dialog::backdrop {
+  background-color: rgba(125, 125, 125, 0.6);
+  backdrop-filter: blur(4px); /* Adds a modern frosted-glass blur */
+}
+
+/* 3. Add a smooth fade-and-scale animation when opened */
+[popover]:popover-open, dialog[open] {
+  animation: popIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+

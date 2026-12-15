@@ -4,7 +4,7 @@ body{
     text-align: center;
 }
 h1{
-    font-size: 5rem;
+    font-size: 8rem;
     margin: 10px;
 }
 label{
@@ -13,24 +13,26 @@ label{
 input[type="checkbox"]{
     transform: scale(3);
     margin: 20px;
+    accent-color: rgb(0, 0, 0);
 }
 .del{
     border: none;
-    background-color: rgb(0, 0, 0);
+    background-color: transparent;
     padding: 0px;
     margin: 10px;
 }
 button{
-    background-color: grey;
+    background-color: transparent;
     color: aliceblue;
     font-size: 2em;
+    border: 5px solid;
 }
 button:hover{
-    background-color: rgb(97, 97, 97);
+    background-color: rgba(37, 37, 37, 0.301);
     color: aliceblue;
 }
 button:active{
-    font-size: 2.5rem;
+    font-size: 1.5rem;
 }
 #newTask{
     font-size: 3rem;
@@ -40,4 +42,9 @@ button:active{
 }
 #newTask:hover{
     font-size:3rem; 
+}
+#shop{
+    position:fixed;
+    top: 90%;
+    left: 90%;
 }
